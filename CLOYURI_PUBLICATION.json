@@ -1,0 +1,8 @@
+{
+  "path": "hardware/qcom/gps",
+  "repository": "cloyuri_android_hardware_qcom_gps",
+  "source_revision": "17927a39b1a40b58d5bf0842446d2c79f97d4c29",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [],
+  "verified_upstream_test_keys": []
+}
