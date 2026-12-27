@@ -2,6 +2,10 @@
 prebuilt_etc {
 
     name: "gps.conf",
+    enabled: select(soong_config_variable("qcom_gnss", "prebuilt_config"), {
+        true: false,
+        default: true,
+    }),
     vendor: true,
     src: "gps.conf",
 }
@@ -9,6 +13,10 @@ prebuilt_etc {
 prebuilt_etc {
 
     name: "batching.conf",
+    enabled: select(soong_config_variable("qcom_gnss", "prebuilt_config"), {
+        true: false,
+        default: true,
+    }),
     vendor: true,
     src: "batching.conf",
 }

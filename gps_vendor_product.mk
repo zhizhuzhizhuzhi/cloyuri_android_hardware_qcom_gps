@@ -1,8 +1,11 @@
 # HAL packages
 ifneq ($(BOARD_VENDOR_QCOM_GPS_LOC_API_HARDWARE),)
 
-PRODUCT_PACKAGES += gps.conf
-PRODUCT_PACKAGES += batching.conf
+ifeq ($(TARGET_PROVIDES_GNSS_CONFIG),true)
+$(call soong_config_set_bool,qcom_gnss,prebuilt_config,true)
+else
+PRODUCT_PACKAGES += gps.conf batching.conf
+endif
 PRODUCT_PACKAGES += gnss_antenna_info.conf
 PRODUCT_PACKAGES += gnss@2.0-base.policy
 PRODUCT_PACKAGES += gnss@2.0-xtra-daemon.policy

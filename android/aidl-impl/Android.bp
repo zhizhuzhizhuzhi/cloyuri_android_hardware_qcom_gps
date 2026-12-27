@@ -122,7 +122,7 @@ cc_library_shared {
 cc_binary {
     defaults: ["qtilocation_prebuilt_impl_defaults"],
     name: "android.hardware.gnss-aidl-service-qti",
-    // Install the launcher; the fuxi GNSS implementation is supplied by vendor blobs.
+    // A board may supply the GNSS implementation as a vendor prebuilt.
     vintf_fragments: ["android.hardware.gnss-aidl-service-qti.xml"],
     vendor: true,
     relative_install_path: "hw",
